@@ -150,9 +150,9 @@ http://127.0.0.1:5000/voting?role=admin
 
 ## 🧑‍💻 Author
 
-**Kallappa Taryal**
-📧 [[YourEmail@example.com](mailto:YourEmail@example.com)]
-🌐 [GitHub Profile Link]
+**SANDEEP KUMAR T**
+📧 [sandeepkumart636@gmail.com)]
+🌐 [[GitHub Profile Link](https://github.com/SANDEEPKUMARAT)]
 
 ---
 
